@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050807">
+  <title>GET MOD SHAFIQ — Command Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="GET MOD SHAFIQ home">
+        <span class="brand-mark">G<span>/</span></span>
+        <span class="brand-copy"><b>GET MOD SHAFIQ</b><small>DEVELOPER CONSOLE</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-link active" data-page="dashboard"><span>▦</span> Dashboard</button>
+        <button class="nav-link" data-page="terminal"><span>⌘</span> Terminal</button>
+        <button class="nav-link" data-page="projects"><span>◈</span> Projects</button>
+        <button class="nav-link" data-page="tools"><span>⌁</span> Developer tools</button>
+        <button class="nav-link" data-page="security"><span>⬡</span> Security center</button>
+      </nav>
+      <div class="side-label side-label-bottom">PREFERENCES</div>
+      <nav class="nav-list">
+        <button class="nav-link" data-page="settings"><span>⚙</span> Settings</button>
+        <button class="nav-link" data-page="about"><span>ⓘ</span> About</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="user-chip"><div class="avatar">G</div><div><b>GMS OPERATOR</b><small>LOCAL DEMO SESSION</small></div><i class="online-dot"></i></div>
+        <small class="side-version">GMS CONSOLE <span>v1.0.0</span></small>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+        <div class="breadcrumb"><span>WORKSPACE</span><i>/</i><b id="breadcrumbTitle">DASHBOARD</b></div>
+        <div class="topbar-right"><span class="live-indicator"><i></i> ALL SYSTEMS NORMAL</span><button class="icon-button" id="clockButton" title="Show local time">◷</button></div>
+      </header>
+
+      <section class="page active-page" id="page-dashboard">
+        <div class="hero-row">
+          <div><div class="eyebrow"><span class="pulse"></span> SYSTEM ONLINE <span class="eyebrow-divider">/</span> WELCOME BACK</div>
+            <h1>Command <span>Center.</span></h1>
+            <p class="hero-subtitle">Your workspace for building, creating and securing digital experiences.</p></div>
+          <div class="hero-stamp"><span>GMS</span><small>EST. DIGITAL<br>WORKSPACE</small></div>
+        </div>
+        <div class="welcome-banner">
+          <div class="banner-grid"></div><div class="banner-content"><span class="mini-tag">GET MOD SHAFIQ // PRIVATE CONSOLE</span><h2>HACKED BY THE<br><em>SILENT HACKER.</em></h2><p>Think beyond limits. Build with precision.</p></div>
+          <div class="banner-orb"><div class="orb-core">GMS</div></div>
+          <span class="banner-code">01001000<br>01000001<br>01000011<br>01001011</span>
+        </div>
+        <div class="section-heading"><div><span class="eyebrow">OVERVIEW</span><h2>System overview</h2></div><span class="subtle">LIVE DEMO DATA</span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>WORKSPACE STATUS</span><b class="stat-icon green">⌁</b></div><strong class="stat-value">ACTIVE</strong><div class="stat-foot"><i class="tiny-dot"></i> Interface operational</div></article>
+          <article class="stat-card"><div class="stat-top"><span>PROJECTS</span><b class="stat-icon blue">◈</b></div><strong class="stat-value">08</strong><div class="stat-foot"> <span class="muted">Demo workspace count</span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>TOOLS AVAILABLE</span><b class="stat-icon pink">⌘</b></div><strong class="stat-value">06</strong><div class="stat-foot"><span class="muted">Developer utilities</span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>SECURITY CHECK</span><b class="stat-icon red">⬡</b></div><strong class="stat-value">READY</strong><div class="stat-foot"><i class="tiny-dot"></i> Demo status only</div></article>
+        </div>
+        <div class="content-grid">
+          <article class="panel terminal-preview"><div class="panel-heading"><div><span class="eyebrow">QUICK ACCESS</span><h3>Terminal output</h3></div><span class="window-dots"><i></i><i></i><i></i></span></div>
+            <div class="terminal-lines"><p><span class="terminal-time">[18:42:01]</span> <b class="green-text">SYSTEM</b> Initializing GMS workspace...</p><p><span class="terminal-time">[18:42:02]</span> <b class="blue-text">INFO</b> Interface modules loaded.</p><p><span class="terminal-time">[18:42:03]</span> <b class="green-text">READY</b> Waiting for operator input<span class="cursor"></span></p></div>
+            <button class="text-action" data-go="terminal">OPEN TERMINAL <span>↗</span></button>
+          </article>
+          <article class="panel quick-panel"><div class="panel-heading"><div><span class="eyebrow">SHORTCUTS</span><h3>Quick launch</h3></div></div>
+            <button class="quick-link" data-go="projects"><span class="quick-icon">◈</span><span><b>Explore projects</b><small>View your workspace</small></span><i>↗</i></button>
+            <button class="quick-link" data-go="tools"><span class="quick-icon blue-bg">⌁</span><span><b>Developer tools</b><small>Open utilities</small></span><i>↗</i></button>
+            <button class="quick-link" data-go="security"><span class="quick-icon pink-bg">⬡</span><span><b>Security center</b><small>Review safe practices</small></span><i>↗</i></button>
+          </article>
+        </div>
+        <footer class="footer"><span>© 2026 GET MOD SHAFIQ</span><span>BUILD <b>•</b> DEBUG <b>•</b> CREATE</span></footer>
+      </section>
+
+      <section class="page" id="page-terminal">
+        <div class="page-title"><span class="eyebrow">WORKSPACE / INTERACTIVE</span><h1>Command <span>Terminal.</span></h1><p>A simulated local terminal for exploring the demo interface.</p></div>
+        <article class="panel terminal-window"><div class="terminal-bar"><span class="window-dots"><i></i><i></i><i></i></span><span>gms-terminal — local demo</span><button id="clearTerminal">CLEAR</button></div><div class="terminal-body" id="terminalOutput"><p class="green-text">GET MOD SHAFIQ // DEMO TERMINAL</p><p class="muted">Type <b>help</b> to see available demo commands.</p><p class="muted">This is a simulated interface; it does not execute system commands.</p></div><form id="terminalForm" class="terminal-input-row"><label for="terminalInput">gms@console:~$</label><input id="terminalInput" autocomplete="off" placeholder="Type help..." aria-label="Terminal command"><button type="submit">RUN ↵</button></form></article>
+      </section>
+
+      <section class="page" id="page-projects">
+        <div class="page-title"><span class="eyebrow">WORKSPACE / LIBRARY</span><h1>Project <span>Vault.</span></h1><p>Sample project cards for your future builds.</p></div>
+        <div class="project-grid">
+          <article class="project-card"><div class="project-symbol">◈</div><span class="project-status">● DEMO</span><h3>Android Studio</h3><p>Native Android application workspace.</p><div class="project-meta"><span>KOTLIN</span><span>01 / 04</span></div></article>
+          <article class="project-card"><div class="project-symbol blue-text">⌘</div><span class="project-status blue-status">● DEMO</span><h3>Web Interface</h3><p>Responsive HTML, CSS and JavaScript UI.</p><div class="project-meta"><span>WEB</span><span>02 / 04</span></div></article>
+          <article class="project-card"><div class="project-symbol pink-text">⬡</div><span class="project-status pink-status">● DEMO</span><h3>Security Review</h3><p>Defensive code and configuration checklist.</p><div class="project-meta"><span>SECURITY</span><span>03 / 04</span></div></article>
+          <article class="project-card"><div class="project-symbol">⌁</div><span class="project-status">● DEMO</span><h3>API Workspace</h3><p>Plan endpoints and service architecture.</p><div class="project-meta"><span>BACKEND</span><span>04 / 04</span></div></article>
+        </div>
+      </section>
+
+      <section class="page" id="page-tools">
+        <div class="page-title"><span class="eyebrow">WORKSPACE / UTILITIES</span><h1>Developer <span>Tools.</span></h1><p>Choose a tool to see its purpose and start a workflow.</p></div>
+        <div class="tool-grid">
+          <button class="tool-card" data-tool="Code Generator"><span>⌘</span><h3>Code Generator</h3><p>Plan and draft structured source code.</p><b>OPEN TOOL ↗</b></button>
+          <button class="tool-card" data-tool="Bug Analyzer"><span class="blue-text">⌁</span><h3>Bug Analyzer</h3><p>Review error messages and troubleshoot code.</p><b>OPEN TOOL ↗</b></button>
+          <button class="tool-card" data-tool="UI Architect"><span class="pink-text">▧</span><h3>UI Architect</h3><p>Explore layouts, components and design systems.</p><b>OPEN TOOL ↗</b></button>
+          <button class="tool-card" data-tool="File Planner"><span>▤</span><h3>File Planner</h3><p>Organize folders and project structure.</p><b>OPEN TOOL ↗</b></button>
+          <button class="tool-card" data-tool="Performance Analyzer"><span class="blue-text">◉</span><h3>Performance Analyzer</h3><p>Identify possible performance improvements.</p><b>OPEN TOOL ↗</b></button>
+          <button class="tool-card" data-tool="Documentation Writer"><span class="pink-text">≡</span><h3>Documentation Writer</h3><p>Create clear technical documentation.</p><b>OPEN TOOL ↗</b></button>
+        </div>
+      </section>
+
+      <section class="page" id="page-security">
+        <div class="page-title"><span class="eyebrow">WORKSPACE / PROTECTION</span><h1>Security <span>Center.</span></h1><p>Defensive development principles for safer software.</p></div>
+        <div class="security-banner"><span class="security-emblem">⬡</span><div><span class="eyebrow">SECURE DEVELOPMENT</span><h2>Build with security in mind.</h2><p>Use these checks as a starting point for authorized projects.</p></div></div>
+        <div class="check-list">
+          <label><input type="checkbox"><span><b>Input validation</b><small>Validate and sanitize untrusted input.</small></span></label>
+          <label><input type="checkbox"><span><b>Permission review</b><small>Request only permissions the app needs.</small></span></label>
+          <label><input type="checkbox"><span><b>Dependency audit</b><small>Review package sources and update dependencies.</small></span></label>
+          <label><input type="checkbox"><span><b>Privacy protection</b><small>Limit collection and exposure of personal data.</small></span></label>
+          <label><input type="checkbox"><span><b>Authorized testing</b><small>Test only systems you own or have permission to assess.</small></span></label>
+        </div>
+      </section>
+
+      <section class="page" id="page-settings">
+        <div class="page-title"><span class="eyebrow">PREFERENCES / DISPLAY</span><h1>Console <span>Settings.</span></h1><p>Adjust this demo interface.</p></div>
+        <article class="panel settings-panel"><div><h3>Interface effects</h3><p>Toggle the decorative scanline overlay.</p></div><label class="switch"><input type="checkbox" id="scanToggle" checked><span></span></label></article>
+        <article class="panel settings-panel"><div><h3>Accent theme</h3><p>Choose the dashboard highlight color.</p></div><select id="accentSelect"><option value="green">Neon green</option><option value="blue">Electric blue</option><option value="pink">Cyber pink</option></select></article>
+        <article class="panel settings-panel"><div><h3>Reset interface</h3><p>Restore the default visual preferences.</p></div><button class="outline-button" id="resetSettings">RESET</button></article>
+      </section>
+
+      <section class="page" id="page-about">
+        <div class="page-title"><span class="eyebrow">INFORMATION / BRAND</span><h1>About <span>GMS.</span></h1><p>Digital creativity with a developer-first mindset.</p></div>
+        <article class="panel about-card"><div class="about-logo">G<span>/</span></div><span class="eyebrow">BRAND PROFILE</span><h2>GET MOD SHAFIQ</h2><p>Professional Cybersecurity &amp; Software Development Team</p><div class="tagline">“HACKED BY THE SILENT HACKER RAJ 🚭”</div><div class="about-details"><span>VERSION <b>1.0.0</b></span><span>PLATFORM <b>WEB DEMO</b></span><span>STACK <b>HTML / CSS / JS</b></span></div></article>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
